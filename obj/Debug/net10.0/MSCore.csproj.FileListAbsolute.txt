@@ -1,0 +1,14 @@
+C:\Users\HP EliteBook\Documents\Work\Traning\MSCore\bin\Debug\net10.0\MSCore.exe
+C:\Users\HP EliteBook\Documents\Work\Traning\MSCore\bin\Debug\net10.0\MSCore.deps.json
+C:\Users\HP EliteBook\Documents\Work\Traning\MSCore\bin\Debug\net10.0\MSCore.runtimeconfig.json
+C:\Users\HP EliteBook\Documents\Work\Traning\MSCore\bin\Debug\net10.0\MSCore.dll
+C:\Users\HP EliteBook\Documents\Work\Traning\MSCore\bin\Debug\net10.0\MSCore.pdb
+C:\Users\HP EliteBook\Documents\Work\Traning\MSCore\obj\Debug\net10.0\MSCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP EliteBook\Documents\Work\Traning\MSCore\obj\Debug\net10.0\MSCore.AssemblyInfoInputs.cache
+C:\Users\HP EliteBook\Documents\Work\Traning\MSCore\obj\Debug\net10.0\MSCore.AssemblyInfo.cs
+C:\Users\HP EliteBook\Documents\Work\Traning\MSCore\obj\Debug\net10.0\MSCore.csproj.CoreCompileInputs.cache
+C:\Users\HP EliteBook\Documents\Work\Traning\MSCore\obj\Debug\net10.0\MSCore.dll
+C:\Users\HP EliteBook\Documents\Work\Traning\MSCore\obj\Debug\net10.0\refint\MSCore.dll
+C:\Users\HP EliteBook\Documents\Work\Traning\MSCore\obj\Debug\net10.0\MSCore.pdb
+C:\Users\HP EliteBook\Documents\Work\Traning\MSCore\obj\Debug\net10.0\MSCore.genruntimeconfig.cache
+C:\Users\HP EliteBook\Documents\Work\Traning\MSCore\obj\Debug\net10.0\ref\MSCore.dll
